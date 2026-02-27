@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/decoy/calc/page": "app/decoy/calc/page.js",
+  "/safety/page": "app/safety/page.js",
+  "/safety/voice/page": "app/safety/voice/page.js",
+  "/safety/text/page": "app/safety/text/page.js",
+  "/contacts/page": "app/contacts/page.js"
+}

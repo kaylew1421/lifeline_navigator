@@ -1,0 +1,9 @@
+{
+  "name": "lifeline-navigator",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "infra/notification-service"
+  ]
+}
